@@ -1,0 +1,15 @@
+torch
+# torchvision >= 0.13 requis pour swin_t (Swin Transformer Tiny)
+# utilisé dans le benchmark inter-architectures.
+torchvision>=0.13
+torchaudio
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+Pillow
+PyYAML
+tqdm
+opencv-python
+jupyter

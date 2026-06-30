@@ -1,0 +1,17 @@
+model,condition,accuracy,precision_macro,recall_macro,f1_macro,delta_acc_vs_clean_baseline,delta_f1_vs_clean_baseline,delta_acc_robust_minus_baseline,delta_f1_robust_minus_baseline
+baseline,clean_test,0.98642,0.9854,0.98335,0.98424,0.0,0.0,0.0,0.0
+baseline,low_brightness_level_3,0.39853,0.4007,0.29099,0.25563,-0.58789,-0.72861,0.0,0.0
+baseline,gaussian_blur_level_3,0.56257,0.66582,0.43805,0.40805,-0.42385,-0.57619,0.0,0.0
+baseline,downsample_upsample_level_3,0.61211,0.67948,0.52034,0.48699,-0.37431,-0.49725,0.0,0.0
+baseline,smartphone_low_light,0.4444,0.30347,0.32774,0.23822,-0.54202,-0.74602,0.0,0.0
+baseline,messaging_recompression,0.72734,0.79424,0.68552,0.64426,-0.25908,-0.33998,0.0,0.0
+baseline,low_contrast_level_2,0.92404,0.9286,0.88036,0.89626,-0.06238,-0.08798,0.0,0.0
+robust,clean_test,0.97872,0.9702,0.97215,0.97073,-0.0077,-0.01351,-0.0077,-0.01351
+robust,low_brightness_level_3,0.58459,0.59069,0.44987,0.41204,-0.40183,-0.5722,0.18606,0.15641
+robust,gaussian_blur_level_3,0.8044,0.83001,0.78257,0.77472,-0.18202,-0.20952,0.24183,0.36667
+robust,downsample_upsample_level_3,0.87303,0.8796,0.85881,0.85138,-0.11339,-0.13286,0.26092,0.36439
+robust,smartphone_low_light,0.59266,0.64873,0.45104,0.40079,-0.39376,-0.58345,0.14826,0.16257
+robust,messaging_recompression,0.94312,0.93209,0.93092,0.92793,-0.0433,-0.05631,0.21578,0.28367
+robust,low_contrast_level_2,0.97321,0.96419,0.96366,0.96334,-0.01321,-0.0209,0.04917,0.06708
+baseline,plantdoc,0.27419,0.23196,0.21981,0.16403,-0.71223,-0.82021,0.0,0.0
+robust,plantdoc,0.25269,0.2945,0.22633,0.18715,-0.73373,-0.79709,-0.0215,0.02312

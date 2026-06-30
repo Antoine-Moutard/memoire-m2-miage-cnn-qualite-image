@@ -1,0 +1,49 @@
+experiment_name: sanity_check_resnet18_pipeline
+dataset_name: plantvillage_tomato
+model_name: resnet18
+model_source: torchvision
+pretrained: true
+
+# Sanity check du pipeline générique : on n'entraîne que quelques epochs
+# pour vérifier la cohérence numérique avec le baseline historique
+# (val_loss / val_acc des premières epochs alignés à ±0.5 pp).
+# Hyperparamètres strictement identiques au baseline historique
+# (mêmes graines, même learning rate, même augmentation), seul le nombre
+# maximum d'epochs est réduit.
+
+data:
+  root_dir: dev/data/plantvillage/raw
+  splits_dir: dev/data/plantvillage/splits
+  val_split: 0.15
+  test_split: 0.15
+  image_size: 224
+  num_classes: 10
+
+external_validation:
+  plantdoc_dir: dev/data/plantdoc/filtered
+  class_mapping: dev/data/mappings/class_mapping_common_tomato.csv
+
+training:
+  batch_size: 32
+  max_epochs: 3
+  learning_rate: 0.001
+  seed: 42
+  augmentation:
+    policy: baseline
+  early_stopping:
+    enabled: true
+    monitor: val_loss
+    patience: 5
+    min_delta: 0.001
+
+evaluation:
+  metrics:
+    - accuracy
+    - precision_macro
+    - recall_macro
+    - f1_macro
+  save_confusion_matrix: true
+  save_classification_report: true
+
+output:
+  dir: dev/outputs/model_benchmark/_sanity/resnet18_pipeline_check

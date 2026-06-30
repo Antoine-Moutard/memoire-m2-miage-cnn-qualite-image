@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-03-18T22:03:48.399042",
+  "experiment_name": "baseline_resnet18_tomato",
+  "model_name": "resnet18",
+  "pretrained": true,
+  "device": "cpu",
+  "num_classes": 10,
+  "class_names": [
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Spider_mites Two-spotted_spider_mite",
+    "Tomato___Target_Spot",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato___Tomato_mosaic_virus",
+    "Tomato___healthy"
+  ],
+  "train_size": 12711,
+  "val_size": 2723,
+  "hyperparameters": {
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "max_epochs": 30,
+    "actual_epochs": 18,
+    "best_epoch": 13,
+    "patience": 5,
+    "min_delta": 0.001,
+    "seed": 42,
+    "image_size": 224,
+    "optimizer": "Adam",
+    "criterion": "CrossEntropyLoss"
+  },
+  "best_val_loss": 0.03331575540662832,
+  "best_val_acc": 0.9867792875504958,
+  "final_train_acc": 0.9796239477617812,
+  "total_time_seconds": 9975.6
+}

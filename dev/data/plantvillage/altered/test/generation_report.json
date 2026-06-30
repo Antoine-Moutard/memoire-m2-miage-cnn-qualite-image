@@ -1,0 +1,281 @@
+{
+  "timestamp": "2026-03-18T18:55:48.647093",
+  "seed": 42,
+  "source_dir": "dev/data/plantvillage/splits/test",
+  "output_dir": "dev/data/plantvillage/altered/test",
+  "config": "dev/config/degradations.yaml",
+  "save_quality": 95,
+  "n_classes": 10,
+  "n_source_images": 2725,
+  "classes": {
+    "Tomato___Bacterial_spot": 319,
+    "Tomato___Early_blight": 150,
+    "Tomato___healthy": 238,
+    "Tomato___Late_blight": 287,
+    "Tomato___Leaf_Mold": 143,
+    "Tomato___Septoria_leaf_spot": 266,
+    "Tomato___Spider_mites Two-spotted_spider_mite": 252,
+    "Tomato___Target_Spot": 210,
+    "Tomato___Tomato_mosaic_virus": 56,
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 804
+  },
+  "variants": [
+    {
+      "family": "optical_blur",
+      "name": "gaussian_blur",
+      "level": 1,
+      "param_value": 1,
+      "n_images": 2725,
+      "dir": "gaussian_blur_level_1"
+    },
+    {
+      "family": "optical_blur",
+      "name": "gaussian_blur",
+      "level": 2,
+      "param_value": 2,
+      "n_images": 2725,
+      "dir": "gaussian_blur_level_2"
+    },
+    {
+      "family": "optical_blur",
+      "name": "gaussian_blur",
+      "level": 3,
+      "param_value": 3,
+      "n_images": 2725,
+      "dir": "gaussian_blur_level_3"
+    },
+    {
+      "family": "optical_blur",
+      "name": "defocus_blur",
+      "level": 1,
+      "param_value": 1,
+      "n_images": 2725,
+      "dir": "defocus_blur_level_1"
+    },
+    {
+      "family": "optical_blur",
+      "name": "defocus_blur",
+      "level": 2,
+      "param_value": 2,
+      "n_images": 2725,
+      "dir": "defocus_blur_level_2"
+    },
+    {
+      "family": "optical_blur",
+      "name": "defocus_blur",
+      "level": 3,
+      "param_value": 3,
+      "n_images": 2725,
+      "dir": "defocus_blur_level_3"
+    },
+    {
+      "family": "optical_blur",
+      "name": "motion_blur",
+      "level": 1,
+      "param_value": 3,
+      "n_images": 2725,
+      "dir": "motion_blur_level_1"
+    },
+    {
+      "family": "optical_blur",
+      "name": "motion_blur",
+      "level": 2,
+      "param_value": 5,
+      "n_images": 2725,
+      "dir": "motion_blur_level_2"
+    },
+    {
+      "family": "optical_blur",
+      "name": "motion_blur",
+      "level": 3,
+      "param_value": 7,
+      "n_images": 2725,
+      "dir": "motion_blur_level_3"
+    },
+    {
+      "family": "exposure_and_light",
+      "name": "low_brightness",
+      "level": 1,
+      "param_value": 0.8,
+      "n_images": 2725,
+      "dir": "low_brightness_level_1"
+    },
+    {
+      "family": "exposure_and_light",
+      "name": "low_brightness",
+      "level": 2,
+      "param_value": 0.6,
+      "n_images": 2725,
+      "dir": "low_brightness_level_2"
+    },
+    {
+      "family": "exposure_and_light",
+      "name": "low_brightness",
+      "level": 3,
+      "param_value": 0.4,
+      "n_images": 2725,
+      "dir": "low_brightness_level_3"
+    },
+    {
+      "family": "exposure_and_light",
+      "name": "high_brightness",
+      "level": 1,
+      "param_value": 1.2,
+      "n_images": 2725,
+      "dir": "high_brightness_level_1"
+    },
+    {
+      "family": "exposure_and_light",
+      "name": "high_brightness",
+      "level": 2,
+      "param_value": 1.4,
+      "n_images": 2725,
+      "dir": "high_brightness_level_2"
+    },
+    {
+      "family": "exposure_and_light",
+      "name": "high_brightness",
+      "level": 3,
+      "param_value": 1.6,
+      "n_images": 2725,
+      "dir": "high_brightness_level_3"
+    },
+    {
+      "family": "exposure_and_light",
+      "name": "low_contrast",
+      "level": 1,
+      "param_value": 0.9,
+      "n_images": 2725,
+      "dir": "low_contrast_level_1"
+    },
+    {
+      "family": "exposure_and_light",
+      "name": "low_contrast",
+      "level": 2,
+      "param_value": 0.7,
+      "n_images": 2725,
+      "dir": "low_contrast_level_2"
+    },
+    {
+      "family": "exposure_and_light",
+      "name": "low_contrast",
+      "level": 3,
+      "param_value": 0.5,
+      "n_images": 2725,
+      "dir": "low_contrast_level_3"
+    },
+    {
+      "family": "sensor_noise",
+      "name": "gaussian_noise",
+      "level": 1,
+      "param_value": 0.01,
+      "n_images": 2725,
+      "dir": "gaussian_noise_level_1"
+    },
+    {
+      "family": "sensor_noise",
+      "name": "gaussian_noise",
+      "level": 2,
+      "param_value": 0.03,
+      "n_images": 2725,
+      "dir": "gaussian_noise_level_2"
+    },
+    {
+      "family": "sensor_noise",
+      "name": "gaussian_noise",
+      "level": 3,
+      "param_value": 0.05,
+      "n_images": 2725,
+      "dir": "gaussian_noise_level_3"
+    },
+    {
+      "family": "compression_and_resolution",
+      "name": "jpeg_compression",
+      "level": 1,
+      "param_value": 90,
+      "n_images": 2725,
+      "dir": "jpeg_compression_level_1"
+    },
+    {
+      "family": "compression_and_resolution",
+      "name": "jpeg_compression",
+      "level": 2,
+      "param_value": 70,
+      "n_images": 2725,
+      "dir": "jpeg_compression_level_2"
+    },
+    {
+      "family": "compression_and_resolution",
+      "name": "jpeg_compression",
+      "level": 3,
+      "param_value": 50,
+      "n_images": 2725,
+      "dir": "jpeg_compression_level_3"
+    },
+    {
+      "family": "compression_and_resolution",
+      "name": "jpeg_compression",
+      "level": 4,
+      "param_value": 30,
+      "n_images": 2725,
+      "dir": "jpeg_compression_level_4"
+    },
+    {
+      "family": "compression_and_resolution",
+      "name": "downsample_upsample",
+      "level": 1,
+      "param_value": 0.75,
+      "n_images": 2725,
+      "dir": "downsample_upsample_level_1"
+    },
+    {
+      "family": "compression_and_resolution",
+      "name": "downsample_upsample",
+      "level": 2,
+      "param_value": 0.5,
+      "n_images": 2725,
+      "dir": "downsample_upsample_level_2"
+    },
+    {
+      "family": "compression_and_resolution",
+      "name": "downsample_upsample",
+      "level": 3,
+      "param_value": 0.25,
+      "n_images": 2725,
+      "dir": "downsample_upsample_level_3"
+    },
+    {
+      "family": "composite",
+      "name": "smartphone_low_light",
+      "components": {
+        "low_brightness": 0.5,
+        "gaussian_noise": 0.03,
+        "jpeg_quality": 50,
+        "gaussian_blur": 1
+      },
+      "n_images": 2725,
+      "dir": "smartphone_low_light"
+    },
+    {
+      "family": "composite",
+      "name": "handheld_motion",
+      "components": {
+        "motion_blur": 5,
+        "gaussian_noise": 0.02,
+        "jpeg_quality": 70
+      },
+      "n_images": 2725,
+      "dir": "handheld_motion"
+    },
+    {
+      "family": "composite",
+      "name": "messaging_recompression",
+      "components": {
+        "downsample_ratio": 0.5,
+        "jpeg_quality": 30
+      },
+      "n_images": 2725,
+      "dir": "messaging_recompression"
+    }
+  ]
+}

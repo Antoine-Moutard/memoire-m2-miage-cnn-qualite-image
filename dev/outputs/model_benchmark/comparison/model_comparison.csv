@@ -1,0 +1,6 @@
+model_name,family,num_params,training_seconds,executed,clean_accuracy,clean_f1_macro,plantdoc_accuracy,plantdoc_f1_macro,f1_clean_test,f1_low_brightness_level_3,f1_gaussian_blur_level_3,f1_downsample_upsample_level_3,f1_smartphone_low_light,f1_messaging_recompression,f1_low_contrast_level_2,f1_plantdoc
+resnet18,CNN résiduel,11181642,9975.6,True,0.98642,0.98424,0.27419,0.16403,0.98424,0.25563,0.40805,0.48699,0.23822,0.64426,0.89626,0.16403
+efficientnet_b0,CNN à scaling composé,4020358,13198.8,True,0.99596,0.99475,0.29301,0.21246,0.99475,0.64283,0.27947,0.42405,0.45255,0.71228,0.95149,0.21246
+densenet121,CNN à connectivité dense,6964106,37417.6,True,0.99046,0.98745,0.2621,0.16448,0.98745,0.3092,0.20929,0.28803,0.18829,0.58803,0.85689,0.16448
+mobilenet_v3_large,CNN mobile-first,4214842,2172.5,True,0.97211,0.96412,0.34005,0.23625,0.96412,0.64444,0.27923,0.4939,0.48366,0.64961,0.89896,0.23625
+swin_t,Vision Transformer hiérarchique,27527044,27439.7,True,0.34202,0.0964,0.09677,0.04045,0.0964,0.01906,0.09696,0.09724,0.01872,0.09813,0.10035,0.04045

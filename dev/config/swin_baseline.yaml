@@ -1,0 +1,45 @@
+experiment_name: benchmark_swin_t_tomato
+dataset_name: plantvillage_tomato
+model_name: swin_t
+model_source: torchvision
+pretrained: true
+
+data:
+  root_dir: dev/data/plantvillage/raw
+  splits_dir: dev/data/plantvillage/splits
+  val_split: 0.15
+  test_split: 0.15
+  image_size: 224
+  num_classes: 10
+
+external_validation:
+  plantdoc_dir: dev/data/plantdoc/filtered
+  class_mapping: dev/data/mappings/class_mapping_common_tomato.csv
+
+training:
+  # Swin-T (28 M paramètres, attention coûteuse) : si l'entraînement CPU
+  # devient trop lent ou échoue par mémoire, ramener batch_size à 16 voire 8.
+  batch_size: 16
+  max_epochs: 30
+  learning_rate: 0.001
+  seed: 785
+  augmentation:
+    policy: baseline
+  early_stopping:
+    enabled: true
+    monitor: val_loss
+    patience: 5
+    min_delta: 0.001
+
+evaluation:
+  metrics:
+    - accuracy
+    - precision_macro
+    - recall_macro
+    - f1_macro
+  save_confusion_matrix: true
+  save_classification_report: true
+
+output:
+  # Nom de dossier aligné sur model_name (swin_t) et sur compare_models.py
+  dir: dev/outputs/model_benchmark/swin_t

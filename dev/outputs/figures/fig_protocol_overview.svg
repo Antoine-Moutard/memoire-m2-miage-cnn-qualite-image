@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+  <defs>
+    <style type="text/css"><![CDATA[
+      .box { fill:#f7f7f7; stroke:#333333; stroke-width:1.2; }
+      .boxmain { fill:#e8eef5; stroke:#4E79A7; stroke-width:1.4; }
+      .title { font-family:Arial,sans-serif; font-size:13px; font-weight:bold; fill:#222; }
+      .txt { font-family:Arial,sans-serif; font-size:10px; fill:#333; }
+      .small { font-family:Arial,sans-serif; font-size:9px; fill:#555; }
+      .arr { stroke:#444; stroke-width:1.2; fill:none; marker-end:url(#mhead); }
+    ]]></style>
+    <marker id="mhead" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 0, 8 4, 0 8" fill="#444"/>
+    </marker>
+  </defs>
+  <text x="360" y="26" text-anchor="middle" class="title">Vue conceptuelle du protocole experimental (alignee sur les chapitres methode et experience)</text>
+
+  <rect x="40" y="52" width="640" height="52" class="boxmain" rx="4"/>
+  <text x="360" y="73" text-anchor="middle" class="txt">PlantVillage tomate : split reproductible train / validation / test (stratifie, graine 42)</text>
+  <text x="360" y="92" text-anchor="middle" class="small">Effets documentes : train 12 711 · val 2 723 · test 2 725 images (10 classes)</text>
+
+  <rect x="40" y="125" width="288" height="118" class="box" rx="4"/>
+  <text x="184" y="148" text-anchor="middle" class="title">Ligne baseline</text>
+  <text x="54" y="172" class="txt">· ResNet18 (ImageNet) fine-tune sur train propre</text>
+  <text x="54" y="190" class="txt">· Evaluation : test propre, 31 jeux de test degrades, PlantDoc</text>
+  <text x="54" y="208" class="txt">   (meme poids, aucune adaptation entre jeux)</text>
+  <text x="54" y="230" class="small">Sorties : dev/outputs/baseline, comparative_tables, degraded_tests, plantdoc_eval</text>
+
+  <rect x="392" y="125" width="288" height="118" class="box" rx="4"/>
+  <text x="536" y="148" text-anchor="middle" class="title">Ligne robustifiee</text>
+  <text x="406" y="172" class="txt">· Second ResNet18, memes splits / hyperparametres</text>
+  <text x="406" y="190" class="txt">· Augmentation ciblee sur le train uniquement (YAML archive)</text>
+  <text x="406" y="208" class="txt">· Comparaisons sur sous-ensemble de conditions + PlantDoc</text>
+  <text x="406" y="228" class="small">Sorties : dev/outputs/resnet18_robust_augmented, comparison/</text>
+
+  <rect x="136" y="268" width="448" height="118" class="box" rx="4"/>
+  <text x="360" y="291" text-anchor="middle" class="title">Phase complementaire  benchmark architectures</text>
+  <text x="154" y="314" class="txt">Entrainement et evaluation selon protocole dédié (memes conditions reduites clefs + PlantDoc 8 classes)</text>
+  <text x="154" y="332" class="txt">Modeles : ResNet-18, EfficientNet-B0, DenseNet-121, MobileNetV3-L, Swin-T</text>
+  <text x="154" y="354" class="small">Interpretation prudentielle : sous-ensemble protocolaire · Swin-T : arret precoce, non convergee (voir training_summary)</text>
+
+  <path d="M 360 104 L 360 118" class="arr"/>
+  <path d="M 184 243 L 184 268" class="arr"/>
+  <path d="M 536 243 L 536 255 Q 536 268 448 268" class="arr"/>
+</svg>

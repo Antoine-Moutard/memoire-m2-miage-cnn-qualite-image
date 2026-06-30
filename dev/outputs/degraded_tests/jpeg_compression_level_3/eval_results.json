@@ -1,0 +1,77 @@
+{
+  "timestamp": "2026-03-18T23:11:06.677639",
+  "dataset_label": "jpeg_compression_level_3",
+  "test_dir": "dev\\data\\plantvillage\\altered\\test\\jpeg_compression_level_3",
+  "model_path": "dev\\outputs\\baseline_resnet18_tomato\\best_model.pth",
+  "num_images": 2725,
+  "num_classes": 10,
+  "device": "cpu",
+  "metrics": {
+    "accuracy": 0.97028,
+    "precision_macro": 0.96651,
+    "recall_macro": 0.96147,
+    "f1_macro": 0.9631
+  },
+  "per_class": {
+    "Tomato___Bacterial_spot": {
+      "precision": 0.99333,
+      "recall": 0.93417,
+      "f1-score": 0.96284,
+      "support": 319.0
+    },
+    "Tomato___Early_blight": {
+      "precision": 0.92361,
+      "recall": 0.88667,
+      "f1-score": 0.90476,
+      "support": 150.0
+    },
+    "Tomato___Late_blight": {
+      "precision": 0.89969,
+      "recall": 1.0,
+      "f1-score": 0.94719,
+      "support": 287.0
+    },
+    "Tomato___Leaf_Mold": {
+      "precision": 0.95804,
+      "recall": 0.95804,
+      "f1-score": 0.95804,
+      "support": 143.0
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "precision": 0.99219,
+      "recall": 0.95489,
+      "f1-score": 0.97318,
+      "support": 266.0
+    },
+    "Tomato___Spider_mites Two-spotted_spider_mite": {
+      "precision": 0.95817,
+      "recall": 1.0,
+      "f1-score": 0.97864,
+      "support": 252.0
+    },
+    "Tomato___Target_Spot": {
+      "precision": 1.0,
+      "recall": 0.88095,
+      "f1-score": 0.93671,
+      "support": 210.0
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "precision": 0.99015,
+      "recall": 1.0,
+      "f1-score": 0.99505,
+      "support": 804.0
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "precision": 0.98246,
+      "recall": 1.0,
+      "f1-score": 0.99115,
+      "support": 56.0
+    },
+    "Tomato___healthy": {
+      "precision": 0.96748,
+      "recall": 1.0,
+      "f1-score": 0.98347,
+      "support": 238.0
+    }
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "timestamp": "2026-05-04T13:21:30.870776",
+  "benchmark_root": "dev\\outputs\\model_benchmark",
+  "conditions": [
+    "clean_test",
+    "low_brightness_level_3",
+    "gaussian_blur_level_3",
+    "downsample_upsample_level_3",
+    "smartphone_low_light",
+    "messaging_recompression",
+    "low_contrast_level_2",
+    "plantdoc"
+  ],
+  "rows": [
+    {
+      "model_name": "resnet18",
+      "family": "CNN résiduel",
+      "num_params": 11181642,
+      "training_seconds": 9975.6,
+      "executed": true,
+      "clean_accuracy": 0.98642,
+      "clean_f1_macro": 0.98424,
+      "plantdoc_accuracy": 0.27419,
+      "plantdoc_f1_macro": 0.16403,
+      "per_condition": {
+        "clean_test": {
+          "status": "ok",
+          "accuracy": 0.98642,
+          "precision_macro": 0.9854,
+          "recall_macro": 0.98335,
+          "f1_macro": 0.98424
+        },
+        "low_brightness_level_3": {
+          "status": "ok",
+          "accuracy": 0.39853,
+          "precision_macro": 0.4007,
+          "recall_macro": 0.29099,
+          "f1_macro": 0.25563
+        },
+        "gaussian_blur_level_3": {
+          "status": "ok",
+          "accuracy": 0.56257,
+          "precision_macro": 0.66582,
+          "recall_macro": 0.43805,
+          "f1_macro": 0.40805
+        },
+        "downsample_upsample_level_3": {
+          "status": "ok",
+          "accuracy": 0.61211,
+          "precision_macro": 0.67948,
+          "recall_macro": 0.52034,
+          "f1_macro": 0.48699
+        },
+        "smartphone_low_light": {
+          "status": "ok",
+          "accuracy": 0.4444,
+          "precision_macro": 0.30347,
+          "recall_macro": 0.32774,
+          "f1_macro": 0.23822
+        },
+        "messaging_recompression": {
+          "status": "ok",
+          "accuracy": 0.72734,
+          "precision_macro": 0.79424,
+          "recall_macro": 0.68552,
+          "f1_macro": 0.64426
+        },
+        "low_contrast_level_2": {
+          "status": "ok",
+          "accuracy": 0.92404,
+          "precision_macro": 0.9286,
+          "recall_macro": 0.88036,
+          "f1_macro": 0.89626
+        },
+        "plantdoc": {
+          "status": "ok",
+          "accuracy": 0.27419,
+          "precision_macro": 0.23196,
+          "recall_macro": 0.21981,
+          "f1_macro": 0.16403
+        }
+      }
+    },
+    {
+      "model_name": "efficientnet_b0",
+      "family": "CNN à scaling composé",
+      "num_params": 4020358,
+      "training_seconds": 13198.8,
+      "executed": true,
+      "clean_accuracy": 0.99596,
+      "clean_f1_macro": 0.99475,
+      "plantdoc_accuracy": 0.29301,
+      "plantdoc_f1_macro": 0.21246,
+      "per_condition": {
+        "clean_test": {
+          "status": "ok",
+          "accuracy": 0.99596,
+          "precision_macro": 0.99573,
+          "recall_macro": 0.99384,
+          "f1_macro": 0.99475
+        },
+        "low_brightness_level_3": {
+          "status": "ok",
+          "accuracy": 0.64367,
+          "precision_macro": 0.84142,
+          "recall_macro": 0.61386,
+          "f1_macro": 0.64283
+        },
+        "gaussian_blur_level_3": {
+          "status": "ok",
+          "accuracy": 0.40954,
+          "precision_macro": 0.62962,
+          "recall_macro": 0.32321,
+          "f1_macro": 0.27947
+        },
+        "downsample_upsample_level_3": {
+          "status": "ok",
+          "accuracy": 0.51266,
+          "precision_macro": 0.76658,
+          "recall_macro": 0.45077,
+          "f1_macro": 0.42405
+        },
+        "smartphone_low_light": {
+          "status": "ok",
+          "accuracy": 0.52073,
+          "precision_macro": 0.67384,
+          "recall_macro": 0.50141,
+          "f1_macro": 0.45255
+        },
+        "messaging_recompression": {
+          "status": "ok",
+          "accuracy": 0.7545,
+          "precision_macro": 0.81671,
+          "recall_macro": 0.734,
+          "f1_macro": 0.71228
+        },
+        "low_contrast_level_2": {
+          "status": "ok",
+          "accuracy": 0.95596,
+          "precision_macro": 0.96086,
+          "recall_macro": 0.94592,
+          "f1_macro": 0.95149
+        },
+        "plantdoc": {
+          "status": "ok",
+          "accuracy": 0.29301,
+          "precision_macro": 0.27939,
+          "recall_macro": 0.27723,
+          "f1_macro": 0.21246
+        }
+      }
+    },
+    {
+      "model_name": "densenet121",
+      "family": "CNN à connectivité dense",
+      "num_params": 6964106,
+      "training_seconds": 37417.6,
+      "executed": true,
+      "clean_accuracy": 0.99046,
+      "clean_f1_macro": 0.98745,
+      "plantdoc_accuracy": 0.2621,
+      "plantdoc_f1_macro": 0.16448,
+      "per_condition": {
+        "clean_test": {
+          "status": "ok",
+          "accuracy": 0.99046,
+          "precision_macro": 0.99057,
+          "recall_macro": 0.98495,
+          "f1_macro": 0.98745
+        },
+        "low_brightness_level_3": {
+          "status": "ok",
+          "accuracy": 0.52991,
+          "precision_macro": 0.47294,
+          "recall_macro": 0.35205,
+          "f1_macro": 0.3092
+        },
+        "gaussian_blur_level_3": {
+          "status": "ok",
+          "accuracy": 0.38679,
+          "precision_macro": 0.56534,
+          "recall_macro": 0.20793,
+          "f1_macro": 0.20929
+        },
+        "downsample_upsample_level_3": {
+          "status": "ok",
+          "accuracy": 0.44844,
+          "precision_macro": 0.56862,
+          "recall_macro": 0.28,
+          "f1_macro": 0.28803
+        },
+        "smartphone_low_light": {
+          "status": "ok",
+          "accuracy": 0.42092,
+          "precision_macro": 0.52804,
+          "recall_macro": 0.24263,
+          "f1_macro": 0.18829
+        },
+        "messaging_recompression": {
+          "status": "ok",
+          "accuracy": 0.64807,
+          "precision_macro": 0.8311,
+          "recall_macro": 0.58658,
+          "f1_macro": 0.58803
+        },
+        "low_contrast_level_2": {
+          "status": "ok",
+          "accuracy": 0.90606,
+          "precision_macro": 0.92717,
+          "recall_macro": 0.83114,
+          "f1_macro": 0.85689
+        },
+        "plantdoc": {
+          "status": "ok",
+          "accuracy": 0.2621,
+          "precision_macro": 0.20789,
+          "recall_macro": 0.21103,
+          "f1_macro": 0.16448
+        }
+      }
+    },
+    {
+      "model_name": "mobilenet_v3_large",
+      "family": "CNN mobile-first",
+      "num_params": 4214842,
+      "training_seconds": 2172.5,
+      "executed": true,
+      "clean_accuracy": 0.97211,
+      "clean_f1_macro": 0.96412,
+      "plantdoc_accuracy": 0.34005,
+      "plantdoc_f1_macro": 0.23625,
+      "per_condition": {
+        "clean_test": {
+          "status": "ok",
+          "accuracy": 0.97211,
+          "precision_macro": 0.95997,
+          "recall_macro": 0.97024,
+          "f1_macro": 0.96412
+        },
+        "low_brightness_level_3": {
+          "status": "ok",
+          "accuracy": 0.70679,
+          "precision_macro": 0.78239,
+          "recall_macro": 0.69775,
+          "f1_macro": 0.64444
+        },
+        "gaussian_blur_level_3": {
+          "status": "ok",
+          "accuracy": 0.44404,
+          "precision_macro": 0.58665,
+          "recall_macro": 0.31699,
+          "f1_macro": 0.27923
+        },
+        "downsample_upsample_level_3": {
+          "status": "ok",
+          "accuracy": 0.57982,
+          "precision_macro": 0.65717,
+          "recall_macro": 0.56049,
+          "f1_macro": 0.4939
+        },
+        "smartphone_low_light": {
+          "status": "ok",
+          "accuracy": 0.57064,
+          "precision_macro": 0.74077,
+          "recall_macro": 0.54402,
+          "f1_macro": 0.48366
+        },
+        "messaging_recompression": {
+          "status": "ok",
+          "accuracy": 0.70716,
+          "precision_macro": 0.78487,
+          "recall_macro": 0.71406,
+          "f1_macro": 0.64961
+        },
+        "low_contrast_level_2": {
+          "status": "ok",
+          "accuracy": 0.9167,
+          "precision_macro": 0.90463,
+          "recall_macro": 0.91222,
+          "f1_macro": 0.89896
+        },
+        "plantdoc": {
+          "status": "ok",
+          "accuracy": 0.34005,
+          "precision_macro": 0.23496,
+          "recall_macro": 0.28576,
+          "f1_macro": 0.23625
+        }
+      }
+    },
+    {
+      "model_name": "swin_t",
+      "family": "Vision Transformer hiérarchique",
+      "num_params": 27527044,
+      "training_seconds": 27439.7,
+      "executed": true,
+      "clean_accuracy": 0.34202,
+      "clean_f1_macro": 0.0964,
+      "plantdoc_accuracy": 0.09677,
+      "plantdoc_f1_macro": 0.04045,
+      "per_condition": {
+        "clean_test": {
+          "status": "ok",
+          "accuracy": 0.34202,
+          "precision_macro": 0.11571,
+          "recall_macro": 0.17946,
+          "f1_macro": 0.0964
+        },
+        "low_brightness_level_3": {
+          "status": "ok",
+          "accuracy": 0.10532,
+          "precision_macro": 0.01053,
+          "recall_macro": 0.1,
+          "f1_macro": 0.01906
+        },
+        "gaussian_blur_level_3": {
+          "status": "ok",
+          "accuracy": 0.33394,
+          "precision_macro": 0.11484,
+          "recall_macro": 0.15721,
+          "f1_macro": 0.09696
+        },
+        "downsample_upsample_level_3": {
+          "status": "ok",
+          "accuracy": 0.33651,
+          "precision_macro": 0.11652,
+          "recall_macro": 0.16015,
+          "f1_macro": 0.09724
+        },
+        "smartphone_low_light": {
+          "status": "ok",
+          "accuracy": 0.10312,
+          "precision_macro": 0.01035,
+          "recall_macro": 0.09791,
+          "f1_macro": 0.01872
+        },
+        "messaging_recompression": {
+          "status": "ok",
+          "accuracy": 0.34495,
+          "precision_macro": 0.12531,
+          "recall_macro": 0.17388,
+          "f1_macro": 0.09813
+        },
+        "low_contrast_level_2": {
+          "status": "ok",
+          "accuracy": 0.33651,
+          "precision_macro": 0.11827,
+          "recall_macro": 0.1808,
+          "f1_macro": 0.10035
+        },
+        "plantdoc": {
+          "status": "ok",
+          "accuracy": 0.09677,
+          "precision_macro": 0.02412,
+          "recall_macro": 0.13369,
+          "f1_macro": 0.04045
+        }
+      }
+    }
+  ]
+}

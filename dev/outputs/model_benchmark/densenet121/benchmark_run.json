@@ -1,0 +1,74 @@
+{
+  "timestamp": "2026-04-28T19:07:51.765979",
+  "model_name": "densenet121",
+  "config": "dev\\config\\densenet121_baseline.yaml",
+  "output_dir": "dev\\outputs\\model_benchmark\\densenet121",
+  "best_model_path": "dev\\outputs\\model_benchmark\\densenet121\\best_model.pth",
+  "training_seconds": 37423.2,
+  "evaluations": [
+    {
+      "condition": "clean_test",
+      "test_dir": "dev\\data\\plantvillage\\splits\\test",
+      "accuracy": 0.99046,
+      "precision_macro": 0.99057,
+      "recall_macro": 0.98495,
+      "f1_macro": 0.98745
+    },
+    {
+      "condition": "low_brightness_level_3",
+      "test_dir": "dev\\data\\plantvillage\\altered\\test\\low_brightness_level_3",
+      "accuracy": 0.52991,
+      "precision_macro": 0.47294,
+      "recall_macro": 0.35205,
+      "f1_macro": 0.3092
+    },
+    {
+      "condition": "gaussian_blur_level_3",
+      "test_dir": "dev\\data\\plantvillage\\altered\\test\\gaussian_blur_level_3",
+      "accuracy": 0.38679,
+      "precision_macro": 0.56534,
+      "recall_macro": 0.20793,
+      "f1_macro": 0.20929
+    },
+    {
+      "condition": "downsample_upsample_level_3",
+      "test_dir": "dev\\data\\plantvillage\\altered\\test\\downsample_upsample_level_3",
+      "accuracy": 0.44844,
+      "precision_macro": 0.56862,
+      "recall_macro": 0.28,
+      "f1_macro": 0.28803
+    },
+    {
+      "condition": "smartphone_low_light",
+      "test_dir": "dev\\data\\plantvillage\\altered\\test\\smartphone_low_light",
+      "accuracy": 0.42092,
+      "precision_macro": 0.52804,
+      "recall_macro": 0.24263,
+      "f1_macro": 0.18829
+    },
+    {
+      "condition": "messaging_recompression",
+      "test_dir": "dev\\data\\plantvillage\\altered\\test\\messaging_recompression",
+      "accuracy": 0.64807,
+      "precision_macro": 0.8311,
+      "recall_macro": 0.58658,
+      "f1_macro": 0.58803
+    },
+    {
+      "condition": "low_contrast_level_2",
+      "test_dir": "dev\\data\\plantvillage\\altered\\test\\low_contrast_level_2",
+      "accuracy": 0.90606,
+      "precision_macro": 0.92717,
+      "recall_macro": 0.83114,
+      "f1_macro": 0.85689
+    },
+    {
+      "condition": "plantdoc",
+      "test_dir": "dev/data/plantdoc/filtered",
+      "accuracy": 0.2621,
+      "precision_macro": 0.20789,
+      "recall_macro": 0.21103,
+      "f1_macro": 0.16448
+    }
+  ]
+}

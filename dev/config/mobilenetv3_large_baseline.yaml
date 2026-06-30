@@ -1,0 +1,43 @@
+experiment_name: benchmark_mobilenetv3_large_tomato
+dataset_name: plantvillage_tomato
+model_name: mobilenet_v3_large
+model_source: torchvision
+pretrained: true
+
+data:
+  root_dir: dev/data/plantvillage/raw
+  splits_dir: dev/data/plantvillage/splits
+  val_split: 0.15
+  test_split: 0.15
+  image_size: 224
+  num_classes: 10
+
+external_validation:
+  plantdoc_dir: dev/data/plantdoc/filtered
+  class_mapping: dev/data/mappings/class_mapping_common_tomato.csv
+
+training:
+  batch_size: 32
+  max_epochs: 30
+  learning_rate: 0.001
+  seed: 163
+  augmentation:
+    policy: baseline
+  early_stopping:
+    enabled: true
+    monitor: val_loss
+    patience: 5
+    min_delta: 0.001
+
+evaluation:
+  metrics:
+    - accuracy
+    - precision_macro
+    - recall_macro
+    - f1_macro
+  save_confusion_matrix: true
+  save_classification_report: true
+
+output:
+  # Nom de dossier aligné sur model_name (mobilenet_v3_large) et sur compare_models.py
+  dir: dev/outputs/model_benchmark/mobilenet_v3_large

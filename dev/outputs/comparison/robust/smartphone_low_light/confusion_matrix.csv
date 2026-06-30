@@ -1,0 +1,11 @@
+,Tomato___Bacterial_spot,Tomato___Early_blight,Tomato___Late_blight,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,Tomato___healthy
+Tomato___Bacterial_spot,223,37,33,0,0,0,0,26,0,0
+Tomato___Early_blight,11,108,27,0,0,0,0,4,0,0
+Tomato___Late_blight,3,15,268,0,0,1,0,0,0,0
+Tomato___Leaf_Mold,6,12,43,75,0,0,0,7,0,0
+Tomato___Septoria_leaf_spot,51,95,53,41,3,1,0,22,0,0
+Tomato___Spider_mites Two-spotted_spider_mite,38,7,1,0,0,118,0,88,0,0
+Tomato___Target_Spot,124,16,15,2,0,7,1,43,0,2
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,0,0,29,0,0,0,0,775,0,0
+Tomato___Tomato_mosaic_virus,0,8,4,1,0,4,0,39,0,0
+Tomato___healthy,18,8,122,0,0,2,0,44,0,44

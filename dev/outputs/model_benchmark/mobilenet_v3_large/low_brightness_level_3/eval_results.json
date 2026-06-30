@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-04-28T23:49:32.900359",
+  "dataset_label": "low_brightness_level_3",
+  "test_dir": "dev\\data\\plantvillage\\altered\\test\\low_brightness_level_3",
+  "model_path": "dev\\outputs\\model_benchmark\\mobilenetv3_large\\best_model.pth",
+  "model_name": "mobilenet_v3_large",
+  "num_images": 2725,
+  "num_classes": 10,
+  "device": "cpu",
+  "metrics": {
+    "accuracy": 0.70679,
+    "precision_macro": 0.78239,
+    "recall_macro": 0.69775,
+    "f1_macro": 0.64444
+  },
+  "per_class": {
+    "Tomato___Bacterial_spot": {
+      "precision": 1.0,
+      "recall": 0.01567,
+      "f1-score": 0.03086,
+      "support": 319.0
+    },
+    "Tomato___Early_blight": {
+      "precision": 0.42412,
+      "recall": 0.72667,
+      "f1-score": 0.53563,
+      "support": 150.0
+    },
+    "Tomato___Late_blight": {
+      "precision": 0.94977,
+      "recall": 0.72474,
+      "f1-score": 0.82213,
+      "support": 287.0
+    },
+    "Tomato___Leaf_Mold": {
+      "precision": 0.72989,
+      "recall": 0.88811,
+      "f1-score": 0.80126,
+      "support": 143.0
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "precision": 0.89623,
+      "recall": 0.35714,
+      "f1-score": 0.51075,
+      "support": 266.0
+    },
+    "Tomato___Spider_mites Two-spotted_spider_mite": {
+      "precision": 0.976,
+      "recall": 0.48413,
+      "f1-score": 0.64721,
+      "support": 252.0
+    },
+    "Tomato___Target_Spot": {
+      "precision": 0.30101,
+      "recall": 0.99048,
+      "f1-score": 0.46171,
+      "support": 210.0
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "precision": 0.92515,
+      "recall": 0.98383,
+      "f1-score": 0.95359,
+      "support": 804.0
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "precision": 0.62651,
+      "recall": 0.92857,
+      "f1-score": 0.7482,
+      "support": 56.0
+    },
+    "Tomato___healthy": {
+      "precision": 0.99524,
+      "recall": 0.87815,
+      "f1-score": 0.93304,
+      "support": 238.0
+    }
+  }
+}

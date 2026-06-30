@@ -1,0 +1,281 @@
+[
+  {
+    "dataset": "low_brightness_level_3",
+    "family": "exposure_and_light",
+    "accuracy": 0.39853,
+    "f1_macro": 0.25563,
+    "distance_accuracy_to_plantdoc": 0.1243,
+    "distance_f1_to_plantdoc": 0.0916,
+    "distance_combined": 0.108
+  },
+  {
+    "dataset": "smartphone_low_light",
+    "family": "composite",
+    "accuracy": 0.4444,
+    "f1_macro": 0.23822,
+    "distance_accuracy_to_plantdoc": 0.1702,
+    "distance_f1_to_plantdoc": 0.0742,
+    "distance_combined": 0.1222
+  },
+  {
+    "dataset": "gaussian_blur_level_3",
+    "family": "optical_blur",
+    "accuracy": 0.56257,
+    "f1_macro": 0.40805,
+    "distance_accuracy_to_plantdoc": 0.2884,
+    "distance_f1_to_plantdoc": 0.244,
+    "distance_combined": 0.2662
+  },
+  {
+    "dataset": "downsample_upsample_level_3",
+    "family": "compression_and_resolution",
+    "accuracy": 0.61211,
+    "f1_macro": 0.48699,
+    "distance_accuracy_to_plantdoc": 0.3379,
+    "distance_f1_to_plantdoc": 0.323,
+    "distance_combined": 0.3304
+  },
+  {
+    "dataset": "gaussian_blur_level_2",
+    "family": "optical_blur",
+    "accuracy": 0.64881,
+    "f1_macro": 0.5435,
+    "distance_accuracy_to_plantdoc": 0.3746,
+    "distance_f1_to_plantdoc": 0.3795,
+    "distance_combined": 0.377
+  },
+  {
+    "dataset": "high_brightness_level_3",
+    "family": "exposure_and_light",
+    "accuracy": 0.65211,
+    "f1_macro": 0.58556,
+    "distance_accuracy_to_plantdoc": 0.3779,
+    "distance_f1_to_plantdoc": 0.4215,
+    "distance_combined": 0.3997
+  },
+  {
+    "dataset": "defocus_blur_level_3",
+    "family": "optical_blur",
+    "accuracy": 0.68954,
+    "f1_macro": 0.59574,
+    "distance_accuracy_to_plantdoc": 0.4154,
+    "distance_f1_to_plantdoc": 0.4317,
+    "distance_combined": 0.4235
+  },
+  {
+    "dataset": "low_contrast_level_3",
+    "family": "exposure_and_light",
+    "accuracy": 0.72624,
+    "f1_macro": 0.58078,
+    "distance_accuracy_to_plantdoc": 0.4521,
+    "distance_f1_to_plantdoc": 0.4167,
+    "distance_combined": 0.4344
+  },
+  {
+    "dataset": "messaging_recompression",
+    "family": "composite",
+    "accuracy": 0.72734,
+    "f1_macro": 0.64426,
+    "distance_accuracy_to_plantdoc": 0.4531,
+    "distance_f1_to_plantdoc": 0.4802,
+    "distance_combined": 0.4667
+  },
+  {
+    "dataset": "defocus_blur_level_2",
+    "family": "optical_blur",
+    "accuracy": 0.78275,
+    "f1_macro": 0.72216,
+    "distance_accuracy_to_plantdoc": 0.5086,
+    "distance_f1_to_plantdoc": 0.5581,
+    "distance_combined": 0.5333
+  },
+  {
+    "dataset": "downsample_upsample_level_2",
+    "family": "compression_and_resolution",
+    "accuracy": 0.78936,
+    "f1_macro": 0.73119,
+    "distance_accuracy_to_plantdoc": 0.5152,
+    "distance_f1_to_plantdoc": 0.5672,
+    "distance_combined": 0.5412
+  },
+  {
+    "dataset": "low_brightness_level_2",
+    "family": "exposure_and_light",
+    "accuracy": 0.80954,
+    "f1_macro": 0.71576,
+    "distance_accuracy_to_plantdoc": 0.5353,
+    "distance_f1_to_plantdoc": 0.5517,
+    "distance_combined": 0.5435
+  },
+  {
+    "dataset": "high_brightness_level_2",
+    "family": "exposure_and_light",
+    "accuracy": 0.82532,
+    "f1_macro": 0.78907,
+    "distance_accuracy_to_plantdoc": 0.5511,
+    "distance_f1_to_plantdoc": 0.625,
+    "distance_combined": 0.5881
+  },
+  {
+    "dataset": "gaussian_blur_level_1",
+    "family": "optical_blur",
+    "accuracy": 0.86275,
+    "f1_macro": 0.82664,
+    "distance_accuracy_to_plantdoc": 0.5886,
+    "distance_f1_to_plantdoc": 0.6626,
+    "distance_combined": 0.6256
+  },
+  {
+    "dataset": "motion_blur_level_3",
+    "family": "optical_blur",
+    "accuracy": 0.88073,
+    "f1_macro": 0.84642,
+    "distance_accuracy_to_plantdoc": 0.6065,
+    "distance_f1_to_plantdoc": 0.6824,
+    "distance_combined": 0.6445
+  },
+  {
+    "dataset": "low_contrast_level_2",
+    "family": "exposure_and_light",
+    "accuracy": 0.92404,
+    "f1_macro": 0.89626,
+    "distance_accuracy_to_plantdoc": 0.6499,
+    "distance_f1_to_plantdoc": 0.7322,
+    "distance_combined": 0.691
+  },
+  {
+    "dataset": "downsample_upsample_level_1",
+    "family": "compression_and_resolution",
+    "accuracy": 0.92037,
+    "f1_macro": 0.90176,
+    "distance_accuracy_to_plantdoc": 0.6462,
+    "distance_f1_to_plantdoc": 0.7377,
+    "distance_combined": 0.692
+  },
+  {
+    "dataset": "handheld_motion",
+    "family": "composite",
+    "accuracy": 0.92844,
+    "f1_macro": 0.90859,
+    "distance_accuracy_to_plantdoc": 0.6542,
+    "distance_f1_to_plantdoc": 0.7446,
+    "distance_combined": 0.6994
+  },
+  {
+    "dataset": "motion_blur_level_2",
+    "family": "optical_blur",
+    "accuracy": 0.92991,
+    "f1_macro": 0.9104,
+    "distance_accuracy_to_plantdoc": 0.6557,
+    "distance_f1_to_plantdoc": 0.7464,
+    "distance_combined": 0.701
+  },
+  {
+    "dataset": "defocus_blur_level_1",
+    "family": "optical_blur",
+    "accuracy": 0.94165,
+    "f1_macro": 0.92808,
+    "distance_accuracy_to_plantdoc": 0.6675,
+    "distance_f1_to_plantdoc": 0.7641,
+    "distance_combined": 0.7158
+  },
+  {
+    "dataset": "low_brightness_level_1",
+    "family": "exposure_and_light",
+    "accuracy": 0.9567,
+    "f1_macro": 0.94781,
+    "distance_accuracy_to_plantdoc": 0.6825,
+    "distance_f1_to_plantdoc": 0.7838,
+    "distance_combined": 0.7331
+  },
+  {
+    "dataset": "high_brightness_level_1",
+    "family": "exposure_and_light",
+    "accuracy": 0.95817,
+    "f1_macro": 0.94715,
+    "distance_accuracy_to_plantdoc": 0.684,
+    "distance_f1_to_plantdoc": 0.7831,
+    "distance_combined": 0.7336
+  },
+  {
+    "dataset": "motion_blur_level_1",
+    "family": "optical_blur",
+    "accuracy": 0.9655,
+    "f1_macro": 0.95753,
+    "distance_accuracy_to_plantdoc": 0.6913,
+    "distance_f1_to_plantdoc": 0.7935,
+    "distance_combined": 0.7424
+  },
+  {
+    "dataset": "jpeg_compression_level_3",
+    "family": "compression_and_resolution",
+    "accuracy": 0.97028,
+    "f1_macro": 0.9631,
+    "distance_accuracy_to_plantdoc": 0.6961,
+    "distance_f1_to_plantdoc": 0.7991,
+    "distance_combined": 0.7476
+  },
+  {
+    "dataset": "gaussian_noise_level_3",
+    "family": "sensor_noise",
+    "accuracy": 0.97284,
+    "f1_macro": 0.96363,
+    "distance_accuracy_to_plantdoc": 0.6986,
+    "distance_f1_to_plantdoc": 0.7996,
+    "distance_combined": 0.7491
+  },
+  {
+    "dataset": "jpeg_compression_level_4",
+    "family": "compression_and_resolution",
+    "accuracy": 0.97578,
+    "f1_macro": 0.97022,
+    "distance_accuracy_to_plantdoc": 0.7016,
+    "distance_f1_to_plantdoc": 0.8062,
+    "distance_combined": 0.7539
+  },
+  {
+    "dataset": "low_contrast_level_1",
+    "family": "exposure_and_light",
+    "accuracy": 0.97908,
+    "f1_macro": 0.97464,
+    "distance_accuracy_to_plantdoc": 0.7049,
+    "distance_f1_to_plantdoc": 0.8106,
+    "distance_combined": 0.7577
+  },
+  {
+    "dataset": "gaussian_noise_level_2",
+    "family": "sensor_noise",
+    "accuracy": 0.98239,
+    "f1_macro": 0.97862,
+    "distance_accuracy_to_plantdoc": 0.7082,
+    "distance_f1_to_plantdoc": 0.8146,
+    "distance_combined": 0.7614
+  },
+  {
+    "dataset": "jpeg_compression_level_1",
+    "family": "compression_and_resolution",
+    "accuracy": 0.98239,
+    "f1_macro": 0.97903,
+    "distance_accuracy_to_plantdoc": 0.7082,
+    "distance_f1_to_plantdoc": 0.815,
+    "distance_combined": 0.7616
+  },
+  {
+    "dataset": "gaussian_noise_level_1",
+    "family": "sensor_noise",
+    "accuracy": 0.98422,
+    "f1_macro": 0.98177,
+    "distance_accuracy_to_plantdoc": 0.71,
+    "distance_f1_to_plantdoc": 0.8177,
+    "distance_combined": 0.7639
+  },
+  {
+    "dataset": "jpeg_compression_level_2",
+    "family": "compression_and_resolution",
+    "accuracy": 0.98606,
+    "f1_macro": 0.9832,
+    "distance_accuracy_to_plantdoc": 0.7119,
+    "distance_f1_to_plantdoc": 0.8192,
+    "distance_combined": 0.7655
+  }
+]

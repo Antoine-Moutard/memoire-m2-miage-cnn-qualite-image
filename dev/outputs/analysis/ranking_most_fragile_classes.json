@@ -1,0 +1,72 @@
+[
+  {
+    "class": "Tomato___Target_Spot",
+    "short_name": "Target sp.",
+    "clean_f1": 0.9757,
+    "avg_f1_drop": 0.4419,
+    "max_f1_drop": 0.9757
+  },
+  {
+    "class": "Tomato___healthy",
+    "short_name": "Healthy",
+    "clean_f1": 1.0,
+    "avg_f1_drop": 0.2785,
+    "max_f1_drop": 1.0
+  },
+  {
+    "class": "Tomato___Early_blight",
+    "short_name": "Early bl.",
+    "clean_f1": 0.9495,
+    "avg_f1_drop": 0.2515,
+    "max_f1_drop": 0.7441
+  },
+  {
+    "class": "Tomato___Septoria_leaf_spot",
+    "short_name": "Septoria",
+    "clean_f1": 0.9925,
+    "avg_f1_drop": 0.2168,
+    "max_f1_drop": 0.9925
+  },
+  {
+    "class": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "short_name": "Spider m.",
+    "clean_f1": 0.9901,
+    "avg_f1_drop": 0.1896,
+    "max_f1_drop": 0.9158
+  },
+  {
+    "class": "Tomato___Bacterial_spot",
+    "short_name": "Bact. spot",
+    "clean_f1": 0.976,
+    "avg_f1_drop": 0.1648,
+    "max_f1_drop": 0.8041
+  },
+  {
+    "class": "Tomato___Tomato_mosaic_virus",
+    "short_name": "Mosaic v.",
+    "clean_f1": 0.9911,
+    "avg_f1_drop": 0.1643,
+    "max_f1_drop": 0.9911
+  },
+  {
+    "class": "Tomato___Late_blight",
+    "short_name": "Late bl.",
+    "clean_f1": 0.9812,
+    "avg_f1_drop": 0.1526,
+    "max_f1_drop": 0.6623
+  },
+  {
+    "class": "Tomato___Leaf_Mold",
+    "short_name": "Leaf mold",
+    "clean_f1": 0.993,
+    "avg_f1_drop": 0.1416,
+    "max_f1_drop": 0.5839
+  },
+  {
+    "class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "short_name": "YLCV",
+    "clean_f1": 0.9932,
+    "avg_f1_drop": 0.0465,
+    "max_f1_drop": 0.2257
+  }
+]

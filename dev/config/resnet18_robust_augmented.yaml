@@ -1,0 +1,62 @@
+# ResNet18 — entraînement avec augmentation ciblée (robustesse)
+#
+# Même architecture, même split, mêmes hyperparamètres que baseline.yaml.
+# Seule différence : policy d'augmentation à l'entraînement (train uniquement).
+# Validation et tests restent propres (CenterCrop, pas d'altération).
+
+experiment_name: resnet18_robust_augmented
+dataset_name: plantvillage_tomato
+model_name: resnet18
+pretrained: true
+
+data:
+  root_dir: dev/data/plantvillage/raw
+  splits_dir: dev/data/plantvillage/splits
+  val_split: 0.15
+  test_split: 0.15
+  image_size: 224
+  num_classes: 10
+
+external_validation:
+  plantdoc_dir: dev/data/plantdoc/filtered
+  class_mapping: dev/data/mappings/class_mapping_common_tomato.csv
+
+training:
+  batch_size: 32
+  max_epochs: 30
+  learning_rate: 0.001
+  seed: 42
+  early_stopping:
+    enabled: true
+    monitor: val_loss
+    patience: 5
+    min_delta: 0.001
+  # Augmentation ciblée : intensités modérées, probabilités < 1 pour éviter
+  # de saturer chaque batch (pas d'injection permanente de cas extrêmes).
+  augmentation:
+    policy: targeted_robust
+    color_jitter:
+      brightness: 0.25
+      contrast: 0.25
+      saturation: 0.12
+      hue: 0.02
+      prob: 0.75
+    gaussian_blur:
+      kernel_size: 5
+      sigma: [0.1, 1.0]
+      prob: 0.22
+    mild_resolution:
+      scale: 0.86
+      prob: 0.14
+
+evaluation:
+  metrics:
+    - accuracy
+    - precision_macro
+    - recall_macro
+    - f1_macro
+  save_confusion_matrix: true
+  save_classification_report: true
+
+output:
+  dir: dev/outputs/resnet18_robust_augmented

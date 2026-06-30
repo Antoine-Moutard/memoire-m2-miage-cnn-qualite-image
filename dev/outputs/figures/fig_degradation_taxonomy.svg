@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360">
+  <defs>
+    <style type="text/css"><![CDATA[
+      .fam { fill:#f7f7f7; stroke:#333; stroke-width:1.1; }
+      .fam1 { stroke:#4E79A7; }
+      .fam2 { stroke:#F28E2B; }
+      .fam3 { stroke:#59A14F; }
+      .fam4 { stroke:#B07AA1; }
+      .fam5 { stroke:#76B7B2; }
+      .h { font-family:Arial,sans-serif; font-size:11px; font-weight:bold; fill:#222; }
+      .b { font-family:Arial,sans-serif; font-size:9px; fill:#333; }
+      .tit { font-family:Arial,sans-serif; font-size:13px; font-weight:bold; fill:#222; }
+      .note { font-family:Arial,sans-serif; font-size:8.5px; fill:#555; }
+    ]]></style>
+  </defs>
+
+  <text x="340" y="22" text-anchor="middle" class="tit">Taxonomie des degradations synthétiques sur le jeu de test</text>
+  <text x="340" y="40" text-anchor="middle" class="note">Figure conceptuelle · familles comme dans comparative_results.json (31 variantes + test propre)</text>
+
+  <rect x="20" y="58" width="120" height="130" class="fam fam1" rx="4"/>
+  <text x="80" y="78" text-anchor="middle" class="h">Flou optique</text>
+  <text x="30" y="98" class="b">" Flou gaussien (niv. 1-3)</text>
+  <text x="30" y="114" class="b">" Flou de defocalisation</text>
+  <text x="30" y="130" class="b">" Flou de mouvement</text>
+
+  <rect x="152" y="58" width="140" height="150" class="fam fam2" rx="4"/>
+  <text x="222" y="78" text-anchor="middle" class="h">Exposition et lumiere</text>
+  <text x="162" y="98" class="b">" Sous-exp. / surexp. (niv. 1-3)</text>
+  <text x="162" y="114" class="b">" Perte de contraste</text>
+
+  <rect x="304" y="58" width="120" height="90" class="fam fam3" rx="4"/>
+  <text x="364" y="78" text-anchor="middle" class="h">Bruit capteur</text>
+  <text x="314" y="98" class="b">" Bruit gaussien (niv. 1-3)</text>
+
+  <rect x="436" y="58" width="146" height="150" class="fam fam4" rx="4"/>
+  <text x="509" y="78" text-anchor="middle" class="h">Compression et resolution</text>
+  <text x="446" y="98" class="b">" Compression JPEG</text>
+  <text x="446" y="114" class="b">  (plusieurs niveaux q)</text>
+  <text x="446" y="132" class="b">" Perte de resolution</text>
+  <text x="446" y="148" class="b">  (facteurs d'echelle)</text>
+
+  <rect x="594" y="58" width="66" height="150" class="fam fam5" rx="4"/>
+  <text x="627" y="78" text-anchor="middle" class="h">Composites</text>
+  <text x="602" y="98" class="b">" Smartphone</text>
+  <text x="602" y="112" class="b">   low-light</text>
+  <text x="602" y="128" class="b">" Recompression</text>
+  <text x="602" y="146" class="b">" Mouvement</text>
+  <text x="602" y="160" class="b">   main tenue</text>
+
+  <text x="340" y="235" text-anchor="middle" class="note">Chaque jeu derive du meme split test PlantVillage (2725 images / variante).</text>
+  <text x="340" y="252" text-anchor="middle" class="note">Le test non degrade (« clean ») sert de reference pour les deltas rapportes dans le memoire.</text>
+</svg>

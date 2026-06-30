@@ -1,0 +1,125 @@
+# Dégradations retenues pour le protocole expérimental
+#
+# Critères de sélection :
+# - pertinence directe avec la question de recherche (qualité d'image)
+# - réalisme dans un contexte de capture mobile / terrain
+# - distinctibilité : chaque dégradation doit apporter une information analytique propre
+# - parcimonie : éviter les redondances et la dispersion de l'analyse
+#
+# Dégradations exclues et justification :
+# - gamma_shift : recouvre largement low_brightness/high_brightness, distinction trop technique
+# - shadow_overlay : difficile à paramétrer de façon contrôlée, confond avec occlusion
+# - highlight_glare : recouvre high_brightness, paramétrage fragile
+# - poisson_noise : visuellement proche de gaussian_noise à niveaux modérés
+# - salt_pepper_noise : peu fréquent sur capteurs smartphone modernes
+# - chromatic_noise : trop spécialisé, faible valeur analytique ajoutée
+# - rescaling_artifacts : recouvre downsample_upsample
+# - capture_variations (rotation, perspective, crop, occlusion) :
+#     ce sont des transformations géométriques, pas des dégradations de qualité d'image ;
+#     elles relèvent davantage de la data augmentation que de la variable étudiée
+# - outdoor_glare (composite) : repose sur highlight_glare (exclu)
+
+degradations:
+
+  optical_blur:
+    - name: gaussian_blur
+      enabled: true
+      justification: >
+        Perte de netteté générale, fréquente sur smartphone (optique bas de gamme,
+        vitre sale, humidité). Dégradation la plus étudiée dans la littérature sur
+        la robustesse des CNN.
+      levels: [1, 2, 3]
+
+    - name: defocus_blur
+      enabled: true
+      justification: >
+        Défaut de mise au point, courant en macro-photographie de feuilles
+        sur smartphone (autofocus imprécis, profondeur de champ réduite).
+      levels: [1, 2, 3]
+
+    - name: motion_blur
+      enabled: true
+      justification: >
+        Flou de mouvement lié au tremblement de la main ou au vent.
+        Situation courante lors de captures terrain sans trépied.
+      levels: [3, 5, 7]
+
+  exposure_and_light:
+    - name: low_brightness
+      enabled: true
+      justification: >
+        Sous-exposition fréquente en conditions terrain : ombre, couvert nuageux,
+        intérieur de serre. Réduit la visibilité des symptômes foliaires.
+      levels: [0.8, 0.6, 0.4]
+
+    - name: high_brightness
+      enabled: true
+      justification: >
+        Surexposition en plein soleil. Peut saturer les zones claires et
+        masquer les variations de couleur caractéristiques de certaines maladies.
+      levels: [1.2, 1.4, 1.6]
+
+    - name: low_contrast
+      enabled: true
+      justification: >
+        Perte de contraste liée à un éclairage diffus, une brume ou
+        un capteur peu performant. Rend les contours et textures
+        des lésions moins discriminants.
+      levels: [0.9, 0.7, 0.5]
+
+  sensor_noise:
+    - name: gaussian_noise
+      enabled: true
+      justification: >
+        Bruit capteur prédominant sur smartphone en faible luminosité
+        ou ISO élevé. Modèle de bruit le plus standard et le plus étudié.
+      levels: [0.01, 0.03, 0.05]
+
+  compression_and_resolution:
+    - name: jpeg_compression
+      enabled: true
+      justification: >
+        Compression lossy omniprésente lors du stockage, du partage
+        par messagerie ou de l'upload sur plateforme. Introduit des
+        artefacts de bloc qui peuvent altérer les textures fines.
+      levels: [90, 70, 50, 30]
+
+    - name: downsample_upsample
+      enabled: true
+      justification: >
+        Perte de résolution simulant un redimensionnement (miniature,
+        envoi compressé, affichage sur écran réduit puis ré-agrandissement).
+        Détruit les détails fins utiles à la classification.
+      levels: [0.75, 0.5, 0.25]
+
+  composite_profiles:
+    - name: smartphone_low_light
+      enabled: true
+      justification: >
+        Profil réaliste simulant une photo prise au smartphone
+        en faible luminosité : sous-exposition, bruit capteur,
+        compression et léger flou cumulés.
+      components:
+        low_brightness: 0.5
+        gaussian_noise: 0.03
+        jpeg_quality: 50
+        gaussian_blur: 1
+
+    - name: handheld_motion
+      enabled: true
+      justification: >
+        Profil simulant une photo prise à la main sans stabilisation :
+        flou de mouvement, léger bruit et compression standard.
+      components:
+        motion_blur: 5
+        gaussian_noise: 0.02
+        jpeg_quality: 70
+
+    - name: messaging_recompression
+      enabled: true
+      justification: >
+        Profil simulant une image partagée via messagerie (WhatsApp,
+        Telegram) : redimensionnement agressif et forte compression JPEG.
+      components:
+        downsample_ratio: 0.5
+        jpeg_quality: 30

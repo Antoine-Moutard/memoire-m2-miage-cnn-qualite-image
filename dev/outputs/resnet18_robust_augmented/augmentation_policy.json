@@ -1,0 +1,22 @@
+{
+  "policy": "targeted_robust",
+  "color_jitter": {
+    "brightness": 0.25,
+    "contrast": 0.25,
+    "saturation": 0.12,
+    "hue": 0.02,
+    "prob": 0.75
+  },
+  "gaussian_blur": {
+    "kernel_size": 5,
+    "sigma": [
+      0.1,
+      1.0
+    ],
+    "prob": 0.22
+  },
+  "mild_resolution": {
+    "scale": 0.86,
+    "prob": 0.14
+  }
+}

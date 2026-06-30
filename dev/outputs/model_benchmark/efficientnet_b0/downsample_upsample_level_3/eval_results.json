@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-04-27T23:04:08.386631",
+  "dataset_label": "downsample_upsample_level_3",
+  "test_dir": "dev\\data\\plantvillage\\altered\\test\\downsample_upsample_level_3",
+  "model_path": "dev\\outputs\\model_benchmark\\efficientnet_b0\\best_model.pth",
+  "model_name": "efficientnet_b0",
+  "num_images": 2725,
+  "num_classes": 10,
+  "device": "cpu",
+  "metrics": {
+    "accuracy": 0.51266,
+    "precision_macro": 0.76658,
+    "recall_macro": 0.45077,
+    "f1_macro": 0.42405
+  },
+  "per_class": {
+    "Tomato___Bacterial_spot": {
+      "precision": 1.0,
+      "recall": 0.02194,
+      "f1-score": 0.04294,
+      "support": 319.0
+    },
+    "Tomato___Early_blight": {
+      "precision": 0.41667,
+      "recall": 0.13333,
+      "f1-score": 0.20202,
+      "support": 150.0
+    },
+    "Tomato___Late_blight": {
+      "precision": 0.20249,
+      "recall": 0.96167,
+      "f1-score": 0.33455,
+      "support": 287.0
+    },
+    "Tomato___Leaf_Mold": {
+      "precision": 0.98148,
+      "recall": 0.37063,
+      "f1-score": 0.53807,
+      "support": 143.0
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "precision": 0.74021,
+      "recall": 0.78195,
+      "f1-score": 0.76051,
+      "support": 266.0
+    },
+    "Tomato___Spider_mites Two-spotted_spider_mite": {
+      "precision": 0.85714,
+      "recall": 0.09524,
+      "f1-score": 0.17143,
+      "support": 252.0
+    },
+    "Tomato___Target_Spot": {
+      "precision": 1.0,
+      "recall": 0.16667,
+      "f1-score": 0.28571,
+      "support": 210.0
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "precision": 0.87226,
+      "recall": 0.8408,
+      "f1-score": 0.85624,
+      "support": 804.0
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "precision": 0.59551,
+      "recall": 0.94643,
+      "f1-score": 0.73103,
+      "support": 56.0
+    },
+    "Tomato___healthy": {
+      "precision": 1.0,
+      "recall": 0.18908,
+      "f1-score": 0.31802,
+      "support": 238.0
+    }
+  }
+}

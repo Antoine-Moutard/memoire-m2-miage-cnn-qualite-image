@@ -1,0 +1,48 @@
+experiment_name: baseline_resnet18_tomato
+dataset_name: plantvillage_tomato
+model_name: resnet18
+pretrained: true
+
+data:
+  root_dir: dev/data/plantvillage/raw
+  splits_dir: dev/data/plantvillage/splits
+  val_split: 0.15
+  test_split: 0.15
+  image_size: 224
+  num_classes: 10
+
+external_validation:
+  plantdoc_dir: dev/data/plantdoc/filtered
+  class_mapping: dev/data/mappings/class_mapping_common_tomato.csv
+
+training:
+  batch_size: 32
+  max_epochs: 30
+  learning_rate: 0.001
+  seed: 42
+  # Baseline explicite : pas d'augmentation au-delà de crop + flip horizontal.
+  augmentation:
+    policy: baseline
+  early_stopping:
+    enabled: true
+    monitor: val_loss
+    patience: 5
+    min_delta: 0.001
+  # Justification : 30 epochs max avec early stopping (patience=5) permet
+  # au modèle de converger sans sur-apprentissage. Le nombre effectif
+  # d'epochs sera déterminé par la convergence sur le val_loss.
+  # Ce compromis évite un entraînement trop court (10 epochs) qui risque
+  # de sous-exploiter le fine-tuning, et un entraînement trop long
+  # qui gaspille du temps sans gain.
+
+evaluation:
+  metrics:
+    - accuracy
+    - precision_macro
+    - recall_macro
+    - f1_macro
+  save_confusion_matrix: true
+  save_classification_report: true
+
+output:
+  dir: dev/outputs/baseline_resnet18_tomato

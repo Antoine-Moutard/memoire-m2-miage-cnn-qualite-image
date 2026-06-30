@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── Données images (trop volumineuses pour GitHub) ──────────────────────────
+# Exclure toutes les images dans dev/data/
+dev/data/**/*.jpg
+dev/data/**/*.jpeg
+dev/data/**/*.JPG
+dev/data/**/*.JPEG
+dev/data/**/*.png
+dev/data/**/*.PNG
+
+# Réinclure uniquement l'échantillon illustratif
+!dev/data/samples/**
+
+# Conserver les fichiers de structure et métadonnées
+!dev/data/**/.gitkeep
+!dev/data/**/metadata/**
+!dev/data/**/mappings/**
+
+# Conserver les manifests de splits (CSV/JSON, pas les images)
+!dev/data/**/splits/**/*.csv
+!dev/data/**/splits/**/*.json
+!dev/data/**/splits/split_report.md
+
+# Conserver les rapports de génération des images dégradées
+!dev/data/**/altered/**/generation_report.json
+!dev/data/**/altered/**/generation_report.md
+
+# ── Poids de modèles (trop lourds — > 40 Mo chacun) ────────────────────────
+dev/outputs/**/*.pth
+dev/outputs/**/*.pt
+dev/outputs/**/*.ckpt
+dev/outputs/**/*.h5
+dev/outputs/**/*.onnx
+
+# Conserver les résultats textuels et figures dans outputs/
+!dev/outputs/**/*.md
+!dev/outputs/**/*.csv
+!dev/outputs/**/*.json
+!dev/outputs/**/*.png
+!dev/outputs/**/*.pdf
+!dev/outputs/**/*.svg
+!dev/outputs/.gitkeep
+
+# Logs
+*.log
